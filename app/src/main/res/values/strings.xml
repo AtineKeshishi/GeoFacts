@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">GeoFacts</string>
+    <string name="search_by_name">Search Country by Name</string>
+    <string name="country_details">Country Details</string>
+    <string name="country_native_name">Native Name</string>
+    <string name="country_capital">Capital</string>
+    <string name="country_region">Region</string>
+    <string name="country_subregion">Subregion</string>
+    <string name="country_currency">Currency</string>
+    <string name="country_languages">Languages</string>
+    <string name="country_area">Area</string>
+    <string name="country_population">Population</string>
+    <string name="country_independent">Independent</string>
+    <string name="country_unMember">UN Member</string>
+    <string name="country_borders">Borders</string>
+
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+</resources>
